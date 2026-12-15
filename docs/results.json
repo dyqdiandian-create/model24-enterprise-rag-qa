@@ -1,0 +1,32 @@
+[
+ {
+  "q": "片段[1]：年假入职满1年5天，满5年10天。[2]：年假需提前3天申请，主管审批。问题：入职6年年假几天，怎么申请？",
+  "a": "**年假天数：**入职满5年为10天，入职6年属于满5年，故年假为10天[1]。\n\n**申请方式：**年假需提前3天申请，经主管审批[2]。\n\n引用片段：[1][2]",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 111, 'total_tokens': 165, 'completion_tokens': 54, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 111}}"
+ },
+ {
+  "q": "片段[1]：产品保修期1年，人为损坏不在保修内。问题：保修期内摔坏了能免费修吗？",
+  "a": "不能免费修。摔坏属于人为损坏，不在保修范围内[1]。\n\n引用片段：[1]",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 96, 'total_tokens': 117, 'completion_tokens': 21, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 96}}"
+ },
+ {
+  "q": "片段[1]：报销需发票原件，次月15日前提交。[2]：交通费单笔超500需部门经理签字。问题：打车600元报销要什么？",
+  "a": "打车600元报销需要：**发票原件**，且需在**次月15日前**提交[1]；因单笔超过500元，还需**部门经理签字**[2]。",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 106, 'total_tokens': 143, 'completion_tokens': 37, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 106}}"
+ },
+ {
+  "q": "片段[1]：门店营业时间9:00-21:00。问题：门店有停车场吗？",
+  "a": "文档未提及门店是否有停车场。\n\n引用片段：[1]",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 91, 'total_tokens': 103, 'completion_tokens': 12, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 91}}"
+ },
+ {
+  "q": "片段[1]：合同付款分三期，签约30%，验收50%，质保期满20%。问题：验收后要付百分之多少，质保金多少？",
+  "a": "验收后需支付合同款的50%[1]。质保金为合同款的20%[1]。\n\n引用片段：[1]",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 101, 'total_tokens': 128, 'completion_tokens': 27, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 101}}"
+ }
+]
