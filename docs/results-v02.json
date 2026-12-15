@@ -1,0 +1,12 @@
+[
+  {
+    "q": "片段[1]退货期限7天，运费买家承担。[2]保修期1年。问：退货期限和保修期？",
+    "a": "- 退货期限为7天，运费由买家承担[1]。\n- 保修期为1年[2]。\n- 两个片段不存在冲突。\n\n引用片段：[1][2]\n引用覆盖率自检：退货期限已引用[1]，保修期已引用[2]，覆盖率100%。",
+    "err": "[usage] {'prompt_tokens': 135, 'total_tokens': 194, 'completion_tokens': 59, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 135}}"
+  },
+  {
+    "q": "片段[1]营业时间9-18点。问：年假几天？",
+    "a": "文档未提及[1]。",
+    "err": "[usage] {'prompt_tokens': 124, 'total_tokens': 130, 'completion_tokens': 6, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 124}}"
+  }
+]
