@@ -27,3 +27,7 @@ Key 只走环境变量，不进仓库。系统提示词见 [system_prompt.txt](s
 Copyright (c) 2026 wdd。本项目按 [MIT License](LICENSE) 授权；再分发须保留版权与许可声明并署名原作者。基座模型权重归其权利人，本仓不含权重，见 [NOTICE](NOTICE)。
 ## v0.2 独立升级 (2026-12-15, wdd)
 参考混合检索/重排RAG（只学方法），独立差异：`validate.py`逐句查引用覆盖，冲突片段双标不裁决，无依据不补答，防幻觉可量化。
+
+## v0.3 升级方案 (2026-12-26, wdd)
+BM25+字n-gram语义代理+RRF融合+引用校验+拒答，方案见
+[docs/upgrade-plan-v03.md](docs/upgrade-plan-v03.md)。未执行未跑分。
